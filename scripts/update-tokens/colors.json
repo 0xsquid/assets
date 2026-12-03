@@ -54391,6 +54391,10 @@
     "solana-mainnet-beta_eq8erpkfbteqm9gnxa7n1a3dqyvvcbxd2qdyvc28bvw": {
       "bgColor": "rgb(253,123,24)",
       "textColor": "#fff"
+    },
+    "solana-mainnet-beta_brkyxuqqxn4zdgz5jfqep4uucovky71zqhldfc3jxfnk": {
+      "bgColor": "rgb(44,49,145)",
+      "textColor": "#fff"
     }
   },
   "chains": {
