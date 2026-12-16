@@ -54555,6 +54555,22 @@
     "solana-mainnet-beta_ceigqgypatgp6x6rsusng17ubeaygwbnzsneglytetch": {
       "bgColor": "rgb(151,82,49)",
       "textColor": "#fff"
+    },
+    "solana-mainnet-beta_2s9ycnwmgvcb4swtxmtu14w1ospd88mvyzdhlvehldvc": {
+      "bgColor": "rgb(97,55,53)",
+      "textColor": "#fff"
+    },
+    "solana-mainnet-beta_h7qxheicb24d8gzdvzakikzicsdwdevyzwvkqjypump": {
+      "bgColor": "rgb(73,106,105)",
+      "textColor": "#fff"
+    },
+    "solana-mainnet-beta_musktxveekz1amvhtrzbjxvhyhhkd8s3pnencmwsd9a": {
+      "bgColor": "rgb(17,23,28)",
+      "textColor": "#fff"
+    },
+    "solana-mainnet-beta_xshbwumhlvberdr1xge5q7txenjrebcaunjtsoxzzvt": {
+      "bgColor": "rgb(2,114,193)",
+      "textColor": "#fff"
     }
   },
   "chains": {
