@@ -54571,6 +54571,354 @@
     "solana-mainnet-beta_xshbwumhlvberdr1xge5q7txenjrebcaunjtsoxzzvt": {
       "bgColor": "rgb(2,114,193)",
       "textColor": "#fff"
+    },
+    "8453_0x8c0d3adcf8ce094e1ae437557ec90a6374dc9bdd": {
+      "bgColor": "rgb(255,255,255)",
+      "textColor": "#000"
+    },
+    "8453_0x6bd83abc39391af1e24826e90237c4bd3468b5d2": {
+      "bgColor": "rgb(12,14,15)",
+      "textColor": "#fff"
+    },
+    "8453_0xa87ee81b2c0bc659307ca2d9ffdc38514dd85263": {
+      "bgColor": "rgb(0,0,0)",
+      "textColor": "#fff"
+    },
+    "8453_0xb2000000000000000000008501b13360000cb2ec": {
+      "bgColor": "rgb(40,106,247)",
+      "textColor": "#fff"
+    },
+    "8453_0xf3081494b87e8d5fb7960f066e931d1d0e6e3d67": {
+      "bgColor": "rgb(255,255,255)",
+      "textColor": "#000"
+    },
+    "8453_0x0555e30da8f98308edb960aa94c0db47230d2b9c": {
+      "bgColor": "rgb(99,96,109)",
+      "textColor": "#fff"
+    },
+    "8453_0x9cb41fd9dc6891bae8187029461bfaadf6cc0c69": {
+      "bgColor": "rgb(255,255,255)",
+      "textColor": "#000"
+    },
+    "8453_0xb20000000000000000000016e38fd364d271ba28": {
+      "bgColor": "rgb(211,163,127)",
+      "textColor": "#fff"
+    },
+    "8453_0x9126236476efba9ad8ab77855c60eb5bf37586eb": {
+      "bgColor": "rgb(0,0,0)",
+      "textColor": "#fff"
+    },
+    "8453_0x4cd9a847f39106e19a4e41aea8a232e915c82af5": {
+      "bgColor": "rgb(0,0,0)",
+      "textColor": "#fff"
+    },
+    "8453_0xc3de830ea07524a0761646a6a4e4be0e114a3c83": {
+      "bgColor": "rgb(235,9,176)",
+      "textColor": "#fff"
+    },
+    "8453_0x23418de10d422ad71c9d5713a2b8991a9c586443": {
+      "bgColor": "rgb(0,0,0)",
+      "textColor": "#fff"
+    },
+    "1_0x8de39b057cc6522230ab19c0205080a8663331ef": {
+      "bgColor": "rgb(240,240,240)",
+      "textColor": "#000"
+    },
+    "1_0x68a47fe1cf42eba4a030a10cd4d6a1031ca3ca0a": {
+      "bgColor": "rgb(72,124,255)",
+      "textColor": "#fff"
+    },
+    "1_0xa314a620827b87a08ec21941ada465066585b5b8": {
+      "bgColor": "rgb(1,2,4)",
+      "textColor": "#fff"
+    },
+    "1_0xa1313eb9f3a445606d9583bcac3ebeb56a858279": {
+      "bgColor": "rgb(19,18,16)",
+      "textColor": "#fff"
+    },
+    "1_0x8b1484d57abbe239bb280661377363b03c89caea": {
+      "bgColor": "rgb(2,9,37)",
+      "textColor": "#fff"
+    },
+    "1_0x0b57b7333c43fe900d17a81bddc67c88c825afd6": {
+      "bgColor": "rgb(143,143,143)",
+      "textColor": "#fff"
+    },
+    "1_0x28d4e499c4cde621e1cea7c9cbf9d43bf75a9525": {
+      "bgColor": "rgb(77,63,230)",
+      "textColor": "#fff"
+    },
+    "1_0xa038a26bf960451b8ce75ec4c92013c6307f8e4e": {
+      "bgColor": "rgb(191,136,52)",
+      "textColor": "#fff"
+    },
+    "1_0x28d38df637db75533bd3f71426f3410a82041544": {
+      "bgColor": "rgb(0,20,20)",
+      "textColor": "#fff"
+    },
+    "1_0x48c3399719b582dd63eb5aadf12a40b4c3f52fa2": {
+      "bgColor": "rgb(131,119,165)",
+      "textColor": "#fff"
+    },
+    "1_0xa86c39fa8341adc5219f355468fc78cec7e8702b": {
+      "bgColor": "rgb(106,186,255)",
+      "textColor": "#fff"
+    },
+    "1_0x1f38d22f4ec3479c8268c85476b9418716bdb115": {
+      "bgColor": "rgb(118,70,44)",
+      "textColor": "#fff"
+    },
+    "1_0x2b591e99afe9f32eaa6214f7b7629768c40eeb39": {
+      "bgColor": "rgb(253,95,96)",
+      "textColor": "#fff"
+    },
+    "1_0xeef9f339514298c6a857efcfc1a762af84438dee": {
+      "bgColor": "rgb(248,76,7)",
+      "textColor": "#fff"
+    },
+    "1_0x02f92800f57bcd74066f5709f1daa1a4302df875": {
+      "bgColor": "rgb(33,44,73)",
+      "textColor": "#fff"
+    },
+    "56_0x10d4183389e99233db3cc981c43443ebd28ebd5e": {
+      "bgColor": "rgb(181,255,0)",
+      "textColor": "#000"
+    },
+    "56_0x9b8e987e6fec8cf1380c4dca7071e2c7853aeea1": {
+      "bgColor": "rgb(231,212,250)",
+      "textColor": "#000"
+    },
+    "56_0xa0c56a8c0692bd10b3fa8f8ba79cf5332b7107f9": {
+      "bgColor": "rgb(110,74,242)",
+      "textColor": "#fff"
+    },
+    "56_0xdb6f1f098b55e36b036603c8e54663a8d907d6e1": {
+      "bgColor": "rgb(0,0,0)",
+      "textColor": "#fff"
+    },
+    "56_0x38dd26788cf2d901e3abf04efe3007d459d0fc53": {
+      "bgColor": "rgb(240,239,235)",
+      "textColor": "#000"
+    },
+    "56_0xbab528425edb1e0e36d3719bc3307d9c8cce8888": {
+      "bgColor": "rgb(245,210,66)",
+      "textColor": "#000"
+    },
+    "56_0x868fced65edbf0056c4163515dd840e9f287a4c3": {
+      "bgColor": "rgb(246,130,32)",
+      "textColor": "#fff"
+    },
+    "56_0x6ced5c6d3f913b48d59fa07abbfe9060c409087c": {
+      "bgColor": "rgb(231,119,39)",
+      "textColor": "#fff"
+    },
+    "56_0x8fce7206e3043dd360f115afa956ee31b90b787c": {
+      "bgColor": "rgb(0,0,0)",
+      "textColor": "#fff"
+    },
+    "56_0x9be61a38725b265bc3eb7bfdf17afdfc9d26c130": {
+      "bgColor": "rgb(254,254,254)",
+      "textColor": "#000"
+    },
+    "56_0xfe1049935c793a8ba171ea5f2e2c5562bed07777": {
+      "bgColor": "rgb(73,82,36)",
+      "textColor": "#fff"
+    },
+    "56_0x9840652dc04fb9db2c43853633f0f62be6f00f98": {
+      "bgColor": "rgb(9,9,13)",
+      "textColor": "#fff"
+    },
+    "56_0x5845684b49aef79a5c0f887f50401c247dca7ac6": {
+      "bgColor": "rgb(174,237,7)",
+      "textColor": "#000"
+    },
+    "56_0x2f8a339b5889ffac4c5a956787cda593b3c36867": {
+      "bgColor": "rgb(36,68,212)",
+      "textColor": "#fff"
+    },
+    "56_0x53ec33cd4fa46b9eced9ca3f6db626c5ffcd55cc": {
+      "bgColor": "rgb(2,0,25)",
+      "textColor": "#fff"
+    },
+    "56_0x75a5863a19af60ec0098d62ed8c34cc594fb470f": {
+      "bgColor": "rgb(0,0,0)",
+      "textColor": "#fff"
+    },
+    "56_0xb5761f36fdfe2892f1b54bc8ee8babb2a1b698d3": {
+      "bgColor": "rgb(0,0,0)",
+      "textColor": "#fff"
+    },
+    "56_0xe747e54783ba3f77a8e5251a3cba19ebe9c0e197": {
+      "bgColor": "rgb(12,24,213)",
+      "textColor": "#fff"
+    },
+    "56_0xf4b385849f2e817e92bffbfb9aeb48f950ff4444": {
+      "bgColor": "rgb(112,76,74)",
+      "textColor": "#fff"
+    },
+    "56_0x539ae81a166e5e80aed211731563e549c411b140": {
+      "bgColor": "rgb(212,235,226)",
+      "textColor": "#000"
+    },
+    "56_0x7427bd9542e64d1ac207a540cfce194b7390a07f": {
+      "bgColor": "rgb(153,153,152)",
+      "textColor": "#fff"
+    },
+    "56_0x91152b4ef635403efbae860edd0f8c321d7c035d": {
+      "bgColor": "rgb(81,254,214)",
+      "textColor": "#000"
+    },
+    "56_0xa227cc36938f0c9e09ce0e64dfab226cad739447": {
+      "bgColor": "rgb(255,255,255)",
+      "textColor": "#000"
+    },
+    "56_0x0e4f6209ed984b21edea43ace6e09559ed051d48": {
+      "bgColor": "rgb(247,245,244)",
+      "textColor": "#000"
+    },
+    "56_0xed9ae3def8d6f052971bb8b6d1975ff267cf9aad": {
+      "bgColor": "rgb(162,199,242)",
+      "textColor": "#000"
+    },
+    "56_0xd721c192d612db77621df57a9fab38418033c02e": {
+      "bgColor": "rgb(181,129,38)",
+      "textColor": "#fff"
+    },
+    "56_0xc61eb549acf4a05ed6e3fe0966f5e213b23541ce": {
+      "bgColor": "rgb(89,56,35)",
+      "textColor": "#fff"
+    },
+    "56_0x87d00066cf131ff54b72b134a217d5401e5392b6": {
+      "bgColor": "rgb(81,90,230)",
+      "textColor": "#fff"
+    },
+    "56_0xa7440029eca41deabd8775ef1d6086b37d4df8d6": {
+      "bgColor": "rgb(24,97,237)",
+      "textColor": "#fff"
+    },
+    "56_0x4c067de26475e1cefee8b8d1f6e2266b33a2372e": {
+      "bgColor": "rgb(25,26,44)",
+      "textColor": "#fff"
+    },
+    "56_0x3aee7602b612de36088f3ffed8c8f10e86ebf2bf": {
+      "bgColor": "rgb(20,51,72)",
+      "textColor": "#fff"
+    },
+    "56_0x11cf6bf6d87cb0eb9c294fd6cbfec91ee3a1a7d0": {
+      "bgColor": "rgb(30,238,177)",
+      "textColor": "#fff"
+    },
+    "56_0xafcc12e4040615e7afe9fb4330eb3d9120acac05": {
+      "bgColor": "rgb(1,1,1)",
+      "textColor": "#fff"
+    },
+    "56_0x26e32dab9f844d7256db4195b3a43750272a51e9": {
+      "bgColor": "rgb(240,181,33)",
+      "textColor": "#fff"
+    },
+    "56_0x5e0d6791edbeeba6a14d1d38e2b8233257118eb1": {
+      "bgColor": "rgb(0,0,0)",
+      "textColor": "#fff"
+    },
+    "56_0x1a5d7e4c3a7f940b240b7357a4bfed30d17f9497": {
+      "bgColor": "rgb(126,225,182)",
+      "textColor": "#000"
+    },
+    "56_0xa1832f7f4e534ae557f9b5ab76de54b1873e498b": {
+      "bgColor": "rgb(0,0,0)",
+      "textColor": "#fff"
+    },
+    "56_0xe5f1ac04227347fb57542e627c117c1e61b787ea": {
+      "bgColor": "rgb(238,194,115)",
+      "textColor": "#000"
+    },
+    "56_0xc4a1e7106d08b7ff947254b6d75cf2b877d55daf": {
+      "bgColor": "rgb(207,187,219)",
+      "textColor": "#000"
+    },
+    "56_0x5d7909f951436d4e6974d841316057df3a622962": {
+      "bgColor": "rgb(255,255,255)",
+      "textColor": "#000"
+    },
+    "56_0x6a2608dabe09bc1128eec7275b92dfb939d5db3f": {
+      "bgColor": "rgb(2,82,252)",
+      "textColor": "#fff"
+    },
+    "56_0x9bafc8d4b487cebff201721702507a3e2c67ad79": {
+      "bgColor": "rgb(245,90,84)",
+      "textColor": "#fff"
+    },
+    "56_0xd98438889ae7364c7e2a3540547fad042fb24642": {
+      "bgColor": "rgb(1,1,1)",
+      "textColor": "#fff"
+    },
+    "56_0xd5df4d260d7a0145f655bcbf3b398076f21016c7": {
+      "bgColor": "rgb(239,238,239)",
+      "textColor": "#000"
+    },
+    "56_0xb994882a1b9bd98a71dd6ea5f61577c42848b0e8": {
+      "bgColor": "rgb(113,114,255)",
+      "textColor": "#fff"
+    },
+    "56_0x9beee89723ceec27d7c2834bec6834208ffdc202": {
+      "bgColor": "rgb(34,34,34)",
+      "textColor": "#fff"
+    },
+    "56_0x722294f6c97102fb0ddb5b907c8d16bdeab3f6d9": {
+      "bgColor": "rgb(54,54,54)",
+      "textColor": "#fff"
+    },
+    "56_0xaf53d56ff99f1322515e54fdde93ff8b3b7dafd5": {
+      "bgColor": "rgb(255,255,255)",
+      "textColor": "#000"
+    },
+    "56_0xa9616e5e23ec1582c2828b025becf3ef610e266f": {
+      "bgColor": "rgb(0,0,0)",
+      "textColor": "#fff"
+    },
+    "56_0xc23db46993f643f1fa0494cd30f9f43505885d84": {
+      "bgColor": "rgb(255,255,255)",
+      "textColor": "#000"
+    },
+    "56_0xe50e3d1a46070444f44df911359033f2937fcc13": {
+      "bgColor": "rgb(9,12,14)",
+      "textColor": "#fff"
+    },
+    "56_0xb0f09ea9ae0515c3551080d4a745c8115aa30e37": {
+      "bgColor": "rgb(78,179,98)",
+      "textColor": "#fff"
+    },
+    "56_0x235b6fe22b4642ada16d311855c49ce7de260841": {
+      "bgColor": "rgb(255,255,255)",
+      "textColor": "#000"
+    },
+    "56_0xf4cb91b103f688bac64a97c9eb78253ac20b93a9": {
+      "bgColor": "rgb(238,194,115)",
+      "textColor": "#000"
+    },
+    "56_0x24824404bb9577697d11a07a5d88341191de6578": {
+      "bgColor": "rgb(240,181,33)",
+      "textColor": "#fff"
+    },
+    "56_0xa3cfb853339b77f385b994799b015cb04b208fe6": {
+      "bgColor": "rgb(0,0,0)",
+      "textColor": "#fff"
+    },
+    "56_0x95c7bd108fd67ae14705577ead2361c3abfb9999": {
+      "bgColor": "rgb(0,0,0)",
+      "textColor": "#fff"
+    },
+    "56_0xdd5126d49b4c1e075c5b4249e289f1a00cc0a285": {
+      "bgColor": "rgb(154,7,46)",
+      "textColor": "#fff"
+    },
+    "56_0x800d454a087fac862d6336e46136e95d6a074fe1": {
+      "bgColor": "rgb(149,153,158)",
+      "textColor": "#fff"
+    },
+    "56_0xad8c787992428cd158e451aab109f724b6bc36de": {
+      "bgColor": "rgb(23,25,26)",
+      "textColor": "#fff"
     }
   },
   "chains": {
