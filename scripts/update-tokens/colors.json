@@ -55115,6 +55115,34 @@
     "solana-mainnet-beta_f6dxcavktqokkjqahgs8awzo8vryemgq58tqknzgzngh": {
       "bgColor": "rgb(199,159,42)",
       "textColor": "#fff"
+    },
+    "8453_0x5ab000ff9b9ffe0349ce5ffa5fd86f217c3680f5": {
+      "bgColor": "rgb(22,70,122)",
+      "textColor": "#fff"
+    },
+    "1_0x00f3c42833c3170159af4e92dbb451fb3f708917": {
+      "bgColor": "rgb(151,109,119)",
+      "textColor": "#fff"
+    },
+    "56_0xb3b02e4a9fb2bd28cc2ff97b0ab3f6b3ec1ee9d2": {
+      "bgColor": "rgb(241,241,241)",
+      "textColor": "#000"
+    },
+    "56_0x990e7154bb999faa9b2fa5ed29e822703311ea85": {
+      "bgColor": "rgb(29,29,29)",
+      "textColor": "#fff"
+    },
+    "56_0xfa6d9b504848606eb9aec04ccc161d169b3f2159": {
+      "bgColor": "rgb(201,166,110)",
+      "textColor": "#fff"
+    },
+    "56_0x3f160760535eb715d5809a26cf55408a2d9844c1": {
+      "bgColor": "rgb(34,35,35)",
+      "textColor": "#fff"
+    },
+    "56_0x7d73496d792fa2c8144788e88217fa4e9a7e18ea": {
+      "bgColor": "rgb(242,255,151)",
+      "textColor": "#000"
     }
   },
   "chains": {
