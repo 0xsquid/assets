@@ -12,4 +12,5 @@
 
 - Consumers use `https://assets.squidrouter.com`. Never hardcode `raw.githubusercontent.com/0xsquid/assets`.
 - Never edit generated WebP files by hand. Regenerate them.
+- A master of a type in `INCLUDE_FOLDERS` is square with no transparent corner. `yarn convert` rejects a new master that is not (`scripts/check-shape.sh`).
 - `yarn test:smoke` runs the update-tokens tests.

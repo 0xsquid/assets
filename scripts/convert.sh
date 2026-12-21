@@ -41,12 +41,16 @@ done
 
 WEBP_DIR="images/webp$SIZE"
 
-# convert_files <input dir> <output dir> <base dir> <size>
+FAILED=0
+
+# convert_files <input dir> <output dir> <base dir> <size> [check-shape]
 convert_files() {
     local input_dir=$1
     local output_dir=$2
     local base_dir=$3
     local size=$4
+    local check_shape=$5
+    local shape_error
 
     for src in "$input_dir"/*.svg "$input_dir"/*.png; do
         [ -f "$src" ] || continue
@@ -58,6 +62,13 @@ convert_files() {
         local out="$output_dir/${subdir:+$subdir/}$filename.webp"
 
         [ -f "$out" ] && continue
+
+        if [ -n "$check_shape" ] && ! shape_error=$(bash scripts/check-shape.sh "$src"); then
+            print_color_message "$shape_error" "$RED"
+            FAILED=1
+            continue
+        fi
+
         mkdir -p "$(dirname "$out")"
 
         local tmp_png="$TMP_DIR/$filename.png"
@@ -87,7 +98,7 @@ for folder in "${INCLUDE_FOLDERS[@]}"; do
 
     print_color_message "Processing folder: $folder" "$YELLOW"
     for dir in $(find "$folder_path" -type d); do
-        convert_files "$dir" "$WEBP_DIR" "$MASTER_DIR" "$SIZE"
+        convert_files "$dir" "$WEBP_DIR" "$MASTER_DIR" "$SIZE" check-shape
     done
 done
 
@@ -102,5 +113,10 @@ for target in "${EXTRA_TARGETS[@]}"; do
     print_color_message "Processing folder: $source_dir at ${target_size}px" "$YELLOW"
     convert_files "$source_dir" "$output_base/webp" "$source_dir" "$target_size"
 done
+
+if [ "$FAILED" -ne 0 ]; then
+    print_color_message "Some images were not converted. See the errors above." "$RED"
+    exit 1
+fi
 
 echo "Conversion completed."
