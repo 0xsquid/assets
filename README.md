@@ -56,7 +56,7 @@ Do not add token files by hand. If you need to fix a token image, see [Fix or re
 
 ### Shape
 
-Manual types: square, full canvas, no rounded corners, solid brand background, glyph centered with some padding. Tokens: rounded or circular. Front ends require these shapes.
+Manual types: square, full canvas, no rounded corners, solid brand background, glyph centered with some padding. Tokens: rounded or circular. Front ends require these shapes. `yarn convert` does not convert a manual-type master that is not square or that has a transparent corner.
 
 Backgrounds must be one solid flat color. Do not use gradients. `yarn update-colors` computes `bgColor` as the average color of the image for each chain and token, and a gradient gives a wrong or muddy color.
 
