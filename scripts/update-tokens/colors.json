@@ -55339,6 +55339,18 @@
     "56_0xc08cd26474722ce93f4d0c34d16201461c10aa8c": {
       "bgColor": "rgb(112,64,252)",
       "textColor": "#fff"
+    },
+    "8453_0xe014d2a4da6e450f21b5050120d291e63c8940fd": {
+      "bgColor": "rgb(8,14,29)",
+      "textColor": "#fff"
+    },
+    "8453_0x5f29bf1588ad90060a5fa99950da88ca60b9f03b": {
+      "bgColor": "rgb(246,244,238)",
+      "textColor": "#000"
+    },
+    "1_0xf944e35f95e819e752f3ccb5faf40957d311e8c5": {
+      "bgColor": "rgb(193,95,151)",
+      "textColor": "#fff"
     }
   },
   "chains": {
