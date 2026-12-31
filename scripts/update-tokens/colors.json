@@ -55371,6 +55371,18 @@
     "solana-mainnet-beta_gxjswdomqkdebhon9alxz8chuusvkg3x8v3najjdpump": {
       "bgColor": "rgb(58,30,61)",
       "textColor": "#fff"
+    },
+    "56_0x3d9be0ac1001cd81c32464276d863d2ffdca4967": {
+      "bgColor": "rgb(255,250,240)",
+      "textColor": "#000"
+    },
+    "solana-mainnet-beta_9dhqtqn6cbmobnbcezvdd6munjjsxdx4rnrtkwausolc": {
+      "bgColor": "rgb(34,73,59)",
+      "textColor": "#fff"
+    },
+    "solana-mainnet-beta_gydpvgkppv8a4ggqqaqsyqjxtqn4s6ym9gkxjnn3mfun": {
+      "bgColor": "rgb(233,122,36)",
+      "textColor": "#fff"
     }
   },
   "chains": {
