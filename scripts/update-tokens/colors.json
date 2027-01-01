@@ -55383,6 +55383,30 @@
     "solana-mainnet-beta_gydpvgkppv8a4ggqqaqsyqjxtqn4s6ym9gkxjnn3mfun": {
       "bgColor": "rgb(233,122,36)",
       "textColor": "#fff"
+    },
+    "8453_0x4eb92702ba4cfbf80561bad64d89c706ac824960": {
+      "bgColor": "rgb(174,8,35)",
+      "textColor": "#fff"
+    },
+    "56_0x0c78d4605c2972e5f989de9019de1fb00c5d3462": {
+      "bgColor": "rgb(5,65,248)",
+      "textColor": "#fff"
+    },
+    "56_0x226a2fa2556c48245e57cd1cba4c6c9e67077dd2": {
+      "bgColor": "rgb(50,66,38)",
+      "textColor": "#fff"
+    },
+    "56_0x4d2d32d8652058bf98c772953e1df5c5c85d9f45": {
+      "bgColor": "rgb(25,28,34)",
+      "textColor": "#fff"
+    },
+    "solana-mainnet-beta_4jpvfkpdnzz9wrvrpodbagpsvcu8zbkn2wuw5gicpump": {
+      "bgColor": "rgb(95,74,51)",
+      "textColor": "#fff"
+    },
+    "solana-mainnet-beta_8ibmatgk82ukptknqtksyypxmsufjhtif44ododvpump": {
+      "bgColor": "rgb(56,61,95)",
+      "textColor": "#fff"
     }
   },
   "chains": {
